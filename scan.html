@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Lumire AI Shade Scan</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <header>
+        <h1 class="logo">LUMIRE</h1>
+        <p class="tagline">FLAWLESS STARTS HERE</p>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="scan.html">AI Shade Scan</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="scan">
+            <h2>AI Shade Scan</h2>
+            <p>Choose your preference:</p>
+            <button onclick="choosePreference('exact')">Exact Skin Color</button>
+            <button onclick="choosePreference('lighter')">Lighter</button>
+            <button onclick="choosePreference('moreOrange')">More Orange</button>
+            <p id="cameraPrompt"></p>
+            <video id="video" width="320" height="240" autoplay style="display:none;"></video>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2025 Lumire. All rights reserved.</p>
